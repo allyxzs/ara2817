@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local catalogue drafts (local-first: keep donor-private data out of git)
+*.local.md
+notes/
+drafts/
+accessions-private/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
